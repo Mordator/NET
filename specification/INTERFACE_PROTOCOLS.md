@@ -18,5 +18,12 @@ To maximize system resilience, the MK-1 platform completely segregates mechanica
 
 ## 4. Adaptive LiDAR Coexistence & Optical SOS Channel (Li-Fi)
 *   **Optics Protection:** To prevent the 15W high-power LiDAR emitters from blinding the sensitive CCD/CMOS matrices of adjacent Star Trackers (Astro-correctors) during close swarm operations, the emitter applies an inverse-square power throttling. Below 20 meters, power is automatically attenuated by a factor of 1000x to a safe threshold of <0.01W.
+
+## 5. Multi-Tiered Autonomous Navigation Array (Beyond LiDAR/Astro)
+To operate reliably within radar-shadowed debris sectors and intense electromagnetic fields of the inductive smelter, the MK-1 platform utilizes a three-tiered redundant navigation architecture:
+*   **Inertial Tier (SINS):** A Strapdown Inertial Navigation System based on Quartz/Fiber-Optic Gyroscopes and solid-state MEMS accelerometers. It computes orientation and delta-V during optical occlusion. SINS drift errors are automatically calibrated to zero upon every successful Star Tracker (Astro-corrector) polling event.
+*   **Network Tier (UWB Triangulation):** Nodes exchange phase-modulated Ultra-Wideband (UWB) radio-frequency signals via structural frame antennas. This creates a real-time, peer-to-peer positioning grid across the entire swarm, allowing coordinate tracking with millimeter precision independently of external infrastructure.
+*   **Kinematic Tier (Piezoelectric Vectoring):** Embedded structural sensors map stress-wave propagation profiles from thruster firings. The onboard computer continuously estimates the shift in the center of mass and the real thrust vector, adaptively updating the positioning log based on internal physical loads.
+
 *   **Sector Masking:** The MASTER node continuously broadcasts the geometric coordinate vectors of all swarm nodes via the CAN bus. Swarm units actively cut out (mask) the laser scanning sectors that intersect with a neighbor's optical axis.
 *   **Backup Optical Link:** In the event of primary RF/Radio communication failure, the LiDAR transmitter reconfigures into a high-frequency modulated laser modem (Optical Li-Fi). It transmits plain-text critical telemetry logs directly into the camera lens of the adjacent node at a 250 kHz modulation rate, ensuring absolute swarm sync under total radio blackout.
