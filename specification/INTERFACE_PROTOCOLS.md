@@ -15,3 +15,8 @@ To maximize system resilience, the MK-1 platform completely segregates mechanica
 *   **Source:** The core thermoacoustic Stirling engine generates a continuous harmonic vibration at 120 Hz.
 *   **Waveguide:** The integrated carbon-metal frame acts as a monolithic acoustic waveguide.
 *   **Detection:** A distributed network of embedded piezoelectric sensors continuously logs the signal spectrum. Any loose mechanical joints, latch degradation, or micro-cracks immediately scatter the 120 Hz wave, generating predictable sub-harmonics (e.g., 240 Hz). The system flags the precise coordinate of the structural anomaly automatically via the CAN bus.
+
+## 4. Adaptive LiDAR Coexistence & Optical SOS Channel (Li-Fi)
+*   **Optics Protection:** To prevent the 15W high-power LiDAR emitters from blinding the sensitive CCD/CMOS matrices of adjacent Star Trackers (Astro-correctors) during close swarm operations, the emitter applies an inverse-square power throttling. Below 20 meters, power is automatically attenuated by a factor of 1000x to a safe threshold of <0.01W.
+*   **Sector Masking:** The MASTER node continuously broadcasts the geometric coordinate vectors of all swarm nodes via the CAN bus. Swarm units actively cut out (mask) the laser scanning sectors that intersect with a neighbor's optical axis.
+*   **Backup Optical Link:** In the event of primary RF/Radio communication failure, the LiDAR transmitter reconfigures into a high-frequency modulated laser modem (Optical Li-Fi). It transmits plain-text critical telemetry logs directly into the camera lens of the adjacent node at a 250 kHz modulation rate, ensuring absolute swarm sync under total radio blackout.
