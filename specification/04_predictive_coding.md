@@ -18,6 +18,9 @@ The operational cycle of the predictive loop relies on minimizing Free Energy th
 $$\hat{y}_t = f(\mu_{t-1})$$
 $$e_t = y_t - \hat{y}_t$$
 
+*   **The Helmholtz Machine & Wake-Sleep Algorithm:** Formulated by [Джеффри Эверест Хинтон (Geoffrey Hinton)](https://wikipedia.org) (University of Toronto / Google). His research on neural networks architecture provides the core mechanism for training internal generative models during the "sleep" cycles of the tug-bot swarm.
+
+
 Where:
 *   $\mu$ represents the hidden state vector (internal "hallucination").
 *   $\hat{y}_t$ is the forward physical projection of the system state.
