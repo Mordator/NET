@@ -55,3 +55,4 @@ Our architectural framework is split into dedicated engineering challenges. See 
 1.  **[Challenge 1]** Thermal validation of the 53cm cube frame (Stefan-Boltzmann law).
 2.  **[Challenge 2]** Python simulation code for Lunar Trebuchet ballistics.
 3.  **[Challenge 3]** Acoustic Passport & Swarm Structural Monitoring.
+4.  **[Challenge 4]** Predictive Swarm Intelligence: Implementing Helmholtz-Rao sensor filtering and Seth-inspired "controlled hallucination" algorithms to optimize 53cm frame CPU thermal-load limits during multi-agent synchronization.
