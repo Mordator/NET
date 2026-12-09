@@ -1,7 +1,7 @@
 import numpy as np
 
 def simulate_fiber_optic_link():
-    # Параметры лазерного приемопередатчика (Оптический CAN)
+    # Параметры лазерного приемопередатчика для оптического протокола обмена
     p_transmitter_dbm = 0.0     # Мощность передатчика в дБм (1 мВт)
     receiver_sensitivity = -30.0 # Чувствительность приемника (дБм), ниже этого — связь пропадет
     
@@ -26,7 +26,7 @@ def simulate_fiber_optic_link():
     p_receiver_dbm = p_transmitter_dbm - total_loss
 
     print("==================================================")
-    print("    PROJECT MK-1: OPTICAL CAN FIBER VALIDATION    ")
+    print("    PROJECT MK-1: OPTICAL DATA-EXCHANGE FIBER VALIDATION    ")
     print("==================================================")
     print(f"Fiber Link Distance:        {fiber_length_meters:.1f} meters")
     print(f"Electro-Magnetic Immunity:  100% [ IMMUNE TO MHD STORM ]")
@@ -37,7 +37,7 @@ def simulate_fiber_optic_link():
     print("OPTICAL LINK VERDICT:")
     if p_receiver_dbm > receiver_sensitivity:
         margin = p_receiver_dbm - receiver_sensitivity
-        print(f"SUCCESS! Optical CAN-link is fully operational with {margin:.2f} dB margin.")
+        print(f"SUCCESS! Optical data-exchange link is fully operational with {margin:.2f} dB margin.")
         print("Swarm communication is locked and bulletproof against inductor noise.")
     else:
         print("WARNING: Optical blackout! Glass is too dark. Increase transmitter power.")

@@ -35,7 +35,7 @@ def simulate_avionics_cryobox():
     print("CRITIQUE VERDICT:")
     if p_peltier_electric < 500.0: # Наш Стирлинг выдает 1000 Вт, так что 466 Вт на Пельтье мы имеем
         print("SUCCESS! The 1kW core easily covers the cryo-box budget.")
-        print("Silicon comfort is sustained. Optical CAN-link is immune to noise.")
+        print("Silicon comfort is sustained. Optical data-exchange link is immune to noise.")
     else:
         print("WARNING: Thermal runaway! Peltier power exceeds core capacity.")
 
