@@ -14,6 +14,7 @@ The project explores a modular orbital swarm system. Architecture notes, mission
 2. Simulation of lunar cargo-launch concepts.
 3. Frame Passport Memory, acoustic reference, and modular servicing.
 4. Swarm exchange protocol and predictive position screening.
+5. Preliminary LEO environmental envelope for altitude, thermal, geomagnetic, and solar conditions ([specification](specification/ENVIRONMENTAL_OPERATING_ENVELOPE.md)).
 
 ## Predictive position screening
 
