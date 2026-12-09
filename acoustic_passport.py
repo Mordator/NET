@@ -41,10 +41,9 @@ def simulate_acoustic_passport(has_defect=False):
     # Вердикт автоматики МК-1
     if any(np.isclose(detected_freqs, 240.0, atol=5)):
         print("VERDICT: WARNING! 240 Hz sub-harmonic detected.")
-        print("Anomaly localized at Docking Interface Left Catch.")
-        print("Action: Initiate self-tightening or assign SLAVE repair.")
+        print("This synthetic demo detects a spectral change but does not determine its location or severity.")
     else:
-        print("VERDICT: Frame structural integrity is 100%.")
+        print("No simulated 240 Hz component detected; this demo does not certify frame integrity.")
     print("==================================================")
 
 if __name__ == "__main__":

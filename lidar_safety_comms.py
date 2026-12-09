@@ -26,7 +26,7 @@ def simulate_lidar_system(distance_meters, is_neighbor_in_sight=False, radio_fai
     if is_neighbor_in_sight and distance_meters < 15.0:
         if current_power <= safe_matrix_threshold:
             print(" -> STATUS: [ SAFE ] Laser power is below blinding threshold.")
-            print(" -> ACTION: Active sector masking enabled via CAN-bus geometry.")
+            print(" -> ACTION: Active sector masking enabled using node geometry from the exchange protocol.")
         else:
             print(" -> STATUS: [ CRITICAL ] Power too high! Emergency emitter throttling applied.")
             current_power = safe_matrix_threshold
