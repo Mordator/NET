@@ -8,9 +8,15 @@ An open-source concept for modular, decentralized orbital infrastructure based o
 
 The project explores a modular orbital swarm system. Architecture notes, mission concepts, and prototype code are available in [`specification/`](specification/).
 
+## The idea—and where it stands
+
+Could a group of modular, serviceable robots help inspect, stabilize, and eventually process orbital debris? MK-1 explores that question. This repository is a public engineering notebook, not a finished spacecraft: the mission and orbit, frame shape, thermal design, and navigation architecture are still being worked out. Concepts and small simulations are not flight-validated systems.
+
+**Start here:** [the project vision and open questions](https://github.com/Mordator/NET/issues/1) · [the preliminary LEO environment](specification/ENVIRONMENTAL_OPERATING_ENVELOPE.md) · [a speculative mission scenario](specification/MISSION_CONCEPT.md).
+
 ## Current research topics
 
-1. Thermal validation of the 53 cm cube frame.
+1. Compare cube and spherical frame concepts for structural loads, thermal control, and maneuvering.
 2. Simulation of lunar cargo-launch concepts.
 3. Frame Passport Memory, acoustic reference, and modular servicing.
 4. Swarm exchange protocol and predictive position screening.
